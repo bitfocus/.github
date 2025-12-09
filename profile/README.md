@@ -1,7 +1,7 @@
-<h1 align="center">Control Your <a href="https://bitfocus.io/companion">Production Workflow</a>.</h1><br>
+<h1 align="center">Control Your <a href="https://companion.free">Production Workflow</a>.</h1><br>
 
 <p align="center">
-  <a href="https://bitfocus.io/companion/">
+  <a href="https://companion.free/">
     <img src="https://raw.githubusercontent.com/bitfocus/companion/2065d27a208ab87bee63d726f9ac8814391d06a7/webui/public/img/icons/256x256.png" alt="Bitfocus Companion logo" height="140">
   </a>
 </p>
